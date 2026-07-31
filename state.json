@@ -1,0 +1,210 @@
+{
+  "JKT-DPS": [
+    {
+      "target_date": "2026-07-29",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-13",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-28",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-12",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-27",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-10-12",
+      "first_tracked_on": "2026-07-14"
+    }
+  ],
+  "JKT-SUB": [
+    {
+      "target_date": "2026-07-29",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-13",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-28",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-12",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-27",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-10-12",
+      "first_tracked_on": "2026-07-14"
+    }
+  ],
+  "JKT-JOG": [
+    {
+      "target_date": "2026-07-29",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-13",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-28",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-12",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-27",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-10-12",
+      "first_tracked_on": "2026-07-14"
+    }
+  ],
+  "JKT-MES": [
+    {
+      "target_date": "2026-07-29",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-13",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-28",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-12",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-27",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-10-12",
+      "first_tracked_on": "2026-07-14"
+    }
+  ],
+  "JKT-UPG": [
+    {
+      "target_date": "2026-07-29",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-13",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-28",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-12",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-27",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-10-12",
+      "first_tracked_on": "2026-07-14"
+    }
+  ],
+  "DPS-SUB": [
+    {
+      "target_date": "2026-07-29",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-13",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-28",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-12",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-27",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-10-12",
+      "first_tracked_on": "2026-07-14"
+    }
+  ],
+  "JKT-BPN": [
+    {
+      "target_date": "2026-07-29",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-13",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-28",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-12",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-27",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-10-12",
+      "first_tracked_on": "2026-07-14"
+    }
+  ],
+  "JKT-PDG": [
+    {
+      "target_date": "2026-07-29",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-13",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-08-28",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-12",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-09-27",
+      "first_tracked_on": "2026-07-14"
+    },
+    {
+      "target_date": "2026-10-12",
+      "first_tracked_on": "2026-07-14"
+    }
+  ]
+}
